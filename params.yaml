@@ -11,7 +11,7 @@ prepare:
 
 train:
   model_type: xgboost        # randomforest | xgboost
-  n_estimators: 50
+  n_estimators: 1
   max_depth: 0               # 0 means "no limit" (None)
   learning_rate: 0.2         # used by xgboost only
   random_state: 42
