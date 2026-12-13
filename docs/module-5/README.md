@@ -6,7 +6,7 @@ lakeFS is data version control at scale. It sits as a layer on top of an object 
 |-------------|-------|
 | Continue from Module 4 | Tuned project with DVC pipeline |
 | Or `git checkout module-5` | Then restore from your DVC remote |
-| No remote | `dvc get git@github.com:alex000kim/dvc_course.git .data/churn.csv -o data/raw/churn.csv && dvc repro` |
+| No remote | `dvc get https://github.com/treeverse/dvc_course .data/churn.csv -o data/raw/churn.csv && dvc repro` |
 | Docker | Installed and running (top-level README, Requirements) |
 | New files | `docker-compose.yml`, `requirements-lakefs.txt`, `src/migrate_to_lakefs.py` |
 
@@ -110,7 +110,7 @@ python src/migrate_to_lakefs.py
 | Fresh checkout with `storage` still pointing at the private demo bucket: skip `dvc pull`, rebuild instead, then run the script. |
 
 ```bash
-dvc get git@github.com:alex000kim/dvc_course.git .data/churn.csv -o data/raw/churn.csv   # regenerate data/raw/churn.csv
+dvc get https://github.com/treeverse/dvc_course .data/churn.csv -o data/raw/churn.csv   # regenerate data/raw/churn.csv
 dvc repro                             # rebuild prepared data, features, model, metrics
 python src/migrate_to_lakefs.py
 ```

@@ -45,7 +45,7 @@ brew install libomp                # macOS only; Linux/Windows wheels bundle it
 | Fetch the churn CSV with `dvc get`. It downloads a file from any Git or DVC repository without tracking it, and works before `dvc init`. Here the source is this course repo, which keeps a copy under `.data/`. |
 
 ```bash
-dvc get git@github.com:alex000kim/dvc_course.git .data/churn.csv -o data/raw/churn.csv
+dvc get https://github.com/treeverse/dvc_course .data/churn.csv -o data/raw/churn.csv
 ```
 
 ```bash
@@ -126,6 +126,9 @@ F1:      0.564
 ROC-AUC: 0.848
 Saved model to models/model.pkl
 ```
+| Your numbers can be a little different |
+|----------------------------------------|
+| Random forest results depend slightly on your operating system and processor. On Linux or Windows with an Intel or AMD chip, you may see F1 about 0.554 and ROC-AUC about 0.846. Anything from about 0.55 to 0.57 is fine, and your setup is correct. The same applies to the RandomForest numbers in Modules 2 and 3. |
 
 ```bash
 dvc add models/model.pkl

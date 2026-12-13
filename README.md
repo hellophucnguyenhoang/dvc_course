@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-# DVC by lakeFS: Data Scientist Course
+# Reproducible ML with DVC by lakeFS
 
 This course teaches [DVC](https://dvc.org) 3.x through one small ML project, a churn model for a retail bank, that you build up over five modules.
 You version the dataset and the model, then turn the training script into a reproducible pipeline.
@@ -84,7 +84,7 @@ brew install libomp
 | Note |
 |------|
 | The demo bucket `s3://dvc-course-bucket` is private, so you cannot pull from it or push to it. |
-| You never need its contents: `dvc get git@github.com:alex000kim/dvc_course.git .data/churn.csv -o data/raw/churn.csv` restores the raw data, `dvc repro` rebuilds the rest. |
+| You never need its contents: `dvc get https://github.com/treeverse/dvc_course.git .data/churn.csv -o data/raw/churn.csv` restores the raw data, `dvc repro` rebuilds the rest. |
 | Use your own S3 bucket if you have one. If you do not, a local folder works as a DVC remote. |
 | There is nothing to configure yet. [Module 1](docs/module-1/README.md) covers the DVC remote options. |
 
