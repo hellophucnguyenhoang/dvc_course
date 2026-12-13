@@ -97,8 +97,8 @@ stages:
       size: 18711562
     - path: src/evaluate.py
       hash: md5
-      md5: 0467301fd0faf9f2aaf1c7d69578ac6f
-      size: 924
+      md5: 1c1408b2415792e2567e2e8bf1a6e740
+      size: 1872
     outs:
     - path: metrics/metrics.json
       hash: md5
