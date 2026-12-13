@@ -39,8 +39,8 @@ stages:
       nfiles: 2
     - path: src/featurize.py
       hash: md5
-      md5: cc88d59aed1d3062d8497515bff85352
-      size: 2080
+      md5: eb409dc2e27048911bf7bd4dc4b3eef1
+      size: 2115
     params:
       params.yaml:
         base:
@@ -82,8 +82,8 @@ stages:
     outs:
     - path: models/model.pkl
       hash: md5
-      md5: dd1a6da2f0e8b68d725dd2df0fcb2258
-      size: 170302
+      md5: 6f8888c5a4074e7167d6b789d5330350
+      size: 170306
   evaluate:
     cmd: python src/evaluate.py
     deps:
@@ -93,8 +93,8 @@ stages:
       size: 224233
     - path: models/model.pkl
       hash: md5
-      md5: dd1a6da2f0e8b68d725dd2df0fcb2258
-      size: 170302
+      md5: 6f8888c5a4074e7167d6b789d5330350
+      size: 170306
     - path: src/evaluate.py
       hash: md5
       md5: 1c1408b2415792e2567e2e8bf1a6e740

@@ -1,4 +1,6 @@
 [core]
     remote = storage
 ['remote "storage"']
-    url = s3://dvc-course-bucket/dvc-course
+    url = s3://dvc-bk/dvc-course
+    endpointurl = https://s3.us-west-004.backblazeb2.com
+    region = us-west-004

@@ -25,7 +25,10 @@ PREPROCESSOR = Path("models/preprocessor.pkl")
 
 def build_preprocessor(numeric, categorical) -> ColumnTransformer:
     numeric_pipe = Pipeline(
-        [("impute", SimpleImputer(strategy="median")), ("scale", StandardScaler())]
+        [
+            ("impute", SimpleImputer(strategy="median")),
+            ("scale", StandardScaler()),
+        ]
     )
     return ColumnTransformer(
         [
