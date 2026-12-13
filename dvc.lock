@@ -74,16 +74,16 @@ stages:
     params:
       params.yaml:
         train:
-          model_type: randomforest
-          n_estimators: 100
+          model_type: xgboost
+          n_estimators: 50
           max_depth: 0
-          learning_rate: 0.1
+          learning_rate: 0.2
           random_state: 42
     outs:
     - path: models/model.pkl
       hash: md5
-      md5: a03dd2e1981e4887d9986a8dc4be341a
-      size: 18711562
+      md5: 6f8888c5a4074e7167d6b789d5330350
+      size: 170306
   evaluate:
     cmd: python src/evaluate.py
     deps:
@@ -93,8 +93,8 @@ stages:
       size: 224233
     - path: models/model.pkl
       hash: md5
-      md5: a03dd2e1981e4887d9986a8dc4be341a
-      size: 18711562
+      md5: 6f8888c5a4074e7167d6b789d5330350
+      size: 170306
     - path: src/evaluate.py
       hash: md5
       md5: 1c1408b2415792e2567e2e8bf1a6e740
@@ -102,5 +102,5 @@ stages:
     outs:
     - path: metrics/metrics.json
       hash: md5
-      md5: 5540b08e3d4a3f466f6e7e7c008f3738
-      size: 38
+      md5: 8009445e88edb495d55ec712c9d87cae
+      size: 39
